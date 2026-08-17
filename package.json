@@ -1,0 +1,22 @@
+{
+  "name": "ainiee-translator",
+  "version": "1.0.0",
+  "description": "High-fidelity Markdown translation skill for AI workflows and tech articles based on AiNiee methodology",
+  "type": "module",
+  "main": "bin/ainiee-translator.mjs",
+  "bin": {
+    "ainiee-translator": "./bin/ainiee-translator.mjs"
+  },
+  "scripts": {
+    "test": "node bin/ainiee-translator.mjs --help"
+  },
+  "keywords": [
+    "antigravity-skill",
+    "ainiee",
+    "translation",
+    "markdown",
+    "ai-workflows"
+  ],
+  "author": "yang0",
+  "license": "MIT"
+}
